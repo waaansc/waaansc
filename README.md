@@ -18,9 +18,11 @@
 
 ### 📜 Certifications & Study
 - 🎯 AWS Solutions Architect Associate
-- 🎯 정보처리기사 (결과 발표 대기 중)
-- 🎯 리눅스 마스터 2급 (준비 중)
+- 🎯 정보처리기사
+- 🎯 리눅스 마스터 2급 (결과 발표 대기 중)
 - 🎯 TOEIC Speaking Advanced Low(160)
+- 🎯 SQLD (학습 중)
+- 🎯 네트워크 관리사 2급 (학습 중)
 
 ---
 
